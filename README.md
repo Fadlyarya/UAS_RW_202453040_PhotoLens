@@ -57,7 +57,7 @@ Seluruh tabel menggunakan engine **InnoDB**, `BIGINT UNSIGNED` auto-increment se
 
 Setelah menjalankan seeder (`DatabaseSeeder`), gunakan kredensial berikut untuk masuk ke halaman Admin:
 
-- **Email:** `admin@lensastudio.com`
+- **Email:** `admin@lensastudio.com` atau `admin@PhotoLens.com`
 - **Password:** `password`
 
 ---
@@ -118,6 +118,7 @@ Setelah menjalankan seeder (`DatabaseSeeder`), gunakan kredensial berikut untuk 
 
 - **Nama:** Fadly Arya Mahmud
 - **NIM:** 202453040
-- **Mata Kuliah:** Rekayasa Web (SIC 309)
+- **Mata Kuliah:** Rekayasa Web (SIC 309B)
+- **Kelas:** B
 - **Program Studi:** Sistem Informasi
 - **Institusi:** Universitas Muria Kudus
