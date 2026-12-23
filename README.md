@@ -57,7 +57,7 @@ Seluruh tabel menggunakan engine **InnoDB**, `BIGINT UNSIGNED` auto-increment se
 
 Setelah menjalankan seeder (`DatabaseSeeder`), gunakan kredensial berikut untuk masuk ke halaman Admin:
 
-- **Email:** `admin@lensastudio.com` atau `admin@PhotoLens.com`
+- **Email:** `admin@lensastudio.com` 
 - **Password:** `password`
 
 ---
